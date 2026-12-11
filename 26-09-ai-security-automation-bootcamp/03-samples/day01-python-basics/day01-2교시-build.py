@@ -1,3 +1,4 @@
+from pathlib import Path
 # -*- coding: utf-8 -*-
 # Day 1 · 2교시 파이썬 기초 교안 v5 — 기초부터 쉽게, 2레이어, 시간표기('상세교안' 단어 미사용)
 import json, os
@@ -488,7 +489,7 @@ md("""## 다음 시간 예고
 
 # ═══ 저장 ═══
 nb={"cells":cells,"metadata":{"kernelspec":{"display_name":"Python 3","language":"python","name":"python3"},"language_info":{"name":"python","version":"3.11"}},"nbformat":4,"nbformat_minor":5}
-out="/Users/hong/jm-teaching-material/26-09-ai-security-automation-bootcamp/03-samples/day01-2교시-파이썬기초-v5.ipynb"
+out = Path(__file__).resolve().with_name("day01-2교시-파이썬기초-v5.ipynb")
 os.makedirs(os.path.dirname(out),exist_ok=True)
 with open(out,"w",encoding="utf-8") as f: json.dump(nb,f,ensure_ascii=False,indent=1)
 print("cells:",len(cells)); print("saved:",out)
