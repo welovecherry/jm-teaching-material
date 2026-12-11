@@ -1,3 +1,4 @@
+from pathlib import Path
 # -*- coding: utf-8 -*-
 # 3과목(접근통제) Day1 · 45-70분 RBAC 데이터 구조 설계와 구현 — v7 스타일 적용, v1
 import json, os
@@ -206,7 +207,7 @@ md("""## 다음 시간 예고
 
 # ═══ 저장 ═══
 nb={"cells":cells,"metadata":{"kernelspec":{"display_name":"Python 3","language":"python","name":"python3"},"language_info":{"name":"python","version":"3.11"}},"nbformat":4,"nbformat_minor":5}
-out="/Users/hong/jm-teaching-material/26-09-ai-security-automation-bootcamp/03-samples/3과목-rbac-데이터구조-v1.ipynb"
+out = Path(__file__).resolve().with_name("3과목-rbac-데이터구조-v1.ipynb")
 os.makedirs(os.path.dirname(out),exist_ok=True)
 with open(out,"w",encoding="utf-8") as f: json.dump(nb,f,ensure_ascii=False,indent=1)
 print("cells:",len(cells)); print("saved:",out)
