@@ -1,3 +1,4 @@
+from pathlib import Path
 # -*- coding: utf-8 -*-
 # Day 1 · 리스트와 딕셔너리 v7 — 함수/메서드 선행설명 + 단계지시형 문제 + 접힌 힌트
 import json, os
@@ -321,7 +322,7 @@ md("""## 다음 시간 예고
 
 # ═══ 저장 ═══
 nb={"cells":cells,"metadata":{"kernelspec":{"display_name":"Python 3","language":"python","name":"python3"},"language_info":{"name":"python","version":"3.11"}},"nbformat":4,"nbformat_minor":5}
-out="/Users/hong/jm-teaching-material/26-09-ai-security-automation-bootcamp/03-samples/day01-리스트와-딕셔너리-v7.ipynb"
+out = Path(__file__).resolve().with_name("day01-리스트와-딕셔너리-v7.ipynb")
 os.makedirs(os.path.dirname(out),exist_ok=True)
 with open(out,"w",encoding="utf-8") as f: json.dump(nb,f,ensure_ascii=False,indent=1)
 print("cells:",len(cells)); print("saved:",out)
