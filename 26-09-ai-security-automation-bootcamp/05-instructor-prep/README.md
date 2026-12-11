@@ -37,4 +37,4 @@ mkdocs serve
 ```bash
 mkdocs gh-deploy
 ```
-> 이 리포는 private이므로 Pages도 비공개 유지 가능합니다. 배포는 스타일 확정 후 진행합니다.
+> 현재 저장소는 public입니다. 예습 자료를 비공개로 취급하지 마세요. 배포 전 공개할 내용과 GitHub Pages 설정을 확인합니다.
